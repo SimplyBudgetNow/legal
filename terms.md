@@ -21,7 +21,7 @@ Keep your sign-in details safe. You are responsible for what you enter. You can 
 - Premium is a subscription sold through Google Play (monthly or yearly), with a free trial where offered.
 - It renews automatically until you cancel. Cancel in Google Play › Subscriptions at least 24 hours before the renewal date.
 - If you cancel during the free trial, you aren't charged.
-- **The bundle** is a one-time purchase that unlocks Premium in SimplyBudget and SimplySplit on the same phone, for as long as both apps are installed from the same Google account.
+- **The bundle** is a one-time purchase that unlocks Premium in SimplyBudget and SimplySplit on the same phone, as long as the app you bought it in stays installed there.
 - Refunds follow Google Play's refund policy.
 - Prices may change; Google Play tells you before a new price applies to you.
 

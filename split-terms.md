@@ -23,7 +23,7 @@ Everything you enter stays on your phone (see the [privacy policy](split-privacy
 - Premium (scanning receipts and splitting them line by line) is sold through Google Play as a monthly or yearly subscription, with a free trial where offered.
 - A subscription renews automatically until you cancel. Cancel in Google Play › Subscriptions at least 24 hours before the renewal date.
 - If you cancel during the free trial, you aren't charged.
-- **The bundle** is a one-time purchase that unlocks Premium in SimplySplit and SimplyBudget on the same phone, for as long as both apps are installed from the same Google account.
+- **The bundle** is a one-time purchase that unlocks Premium in SimplySplit and SimplyBudget on the same phone, as long as the app you bought it in stays installed there.
 - Refunds follow Google Play's refund policy.
 - Prices may change; Google Play tells you before a new price applies to you.
 
