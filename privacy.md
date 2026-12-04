@@ -34,7 +34,7 @@ SimplyBudget ("the app") is made by [BUSINESS NAME], [ADDRESS], Türkiye ("we", 
 
 ## The AI coach (Premium)
 
-When you use the AI coach or AI insight cards, the app sends our server a summary: totals, categories and budget state, your question, and notes you asked the coach to remember. Our server passes it to Google's Gemini API to write the answer, and returns the answer to you. Your individual transactions, notes and account names are not sent. We don't keep your questions or answers on our server; the conversation and the coach's notes stay on your phone.
+When you use the AI coach or AI insight cards, the app sends our server a summary: totals, categories and budget state, your question, and notes you asked the coach to remember. Our server passes it to Google's Gemini API to write the answer, and returns the answer to you. Your individual transactions, notes and account names are not sent. If you ask a question by voice, your phone's own speech recognition (Apple's or Google's) turns it into text; we never receive the audio. We don't keep your questions or answers on our server; the conversation and the coach's notes stay on your phone.
 
 To limit costs, we count AI requests per day. The count is stored against a one-way hash of your email address, is kept for 7 days and is not linked to your account.
 
