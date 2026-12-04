@@ -2,8 +2,6 @@
 title: SimplyBudget Terms of Use
 ---
 
-# SimplyBudget Terms of Use
-
 > DRAFT — fill in the bracketed parts and have it reviewed before publishing. On iOS, Apple's standard EULA applies instead.
 
 **Effective date:** [DATE]

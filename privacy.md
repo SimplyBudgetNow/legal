@@ -2,8 +2,6 @@
 title: SimplyBudget Privacy Policy
 ---
 
-# SimplyBudget Privacy Policy
-
 > DRAFT — fill in the bracketed parts and have it reviewed before publishing.
 
 **Effective date:** [DATE]
