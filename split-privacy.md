@@ -20,7 +20,7 @@ SimplySplit doesn't collect your data. There's no account and no sign-in. Everyt
 
 ## What leaves your phone
 
-- **Exchange rates:** the app downloads currency rates from the Central Bank of the Republic of Türkiye. The request contains no personal information.
+- **Exchange rates:** the app downloads currency rates from the Central Bank of the Republic of Türkiye and the European Central Bank (through api.frankfurter.dev). These requests contain no personal information.
 - **What you share yourself:** when you use Share, you choose the app and the person it goes to.
 - **Purchases** are handled by Apple or Google Play. We never see your card details.
 

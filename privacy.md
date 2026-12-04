@@ -17,7 +17,7 @@ SimplyBudget ("the app") is made by [BUSINESS NAME], [ADDRESS], Türkiye ("we", 
 
 ## What we collect
 
-**Without an account:** nothing leaves your phone, except requests for currency exchange rates, which contain no personal information.
+**Without an account:** nothing leaves your phone, except requests for currency exchange rates (from the Central Bank of the Republic of Türkiye and the European Central Bank, through api.frankfurter.dev), which contain no personal information.
 
 **With an account:**
 
