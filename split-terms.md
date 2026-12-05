@@ -2,11 +2,9 @@
 title: SimplySplit Terms of Use
 ---
 
-> DRAFT — fill in the bracketed parts and have it reviewed before publishing. On iOS, Apple's standard EULA applies instead.
+**Effective date:** 5 December 2026
 
-**Effective date:** [DATE]
-
-These terms are between you and [BUSINESS NAME], Türkiye ("we"). By using SimplySplit you accept them.
+These terms are between you and Bilgehan Altıntaş, Türkiye ("we"). By using SimplySplit you accept them.
 
 ## The app
 
@@ -16,7 +14,7 @@ Receipt scanning reads text from a photo on your phone and can misread it. Check
 
 ## Your data
 
-Everything you enter stays on your phone (see the [privacy policy](split-privacy)). If you delete the app, or lose or reset your phone, that data is gone, and we can't recover it.
+Without an account, everything you enter stays on your phone, and if you delete the app or lose or reset your phone, that data is gone and we can't recover it. With an account, your groups are kept on our server and sync between your devices and the group's members (see the [privacy policy](split-privacy)).
 
 ## Premium
 
@@ -37,4 +35,4 @@ The app is provided "as is". To the extent the law allows, we aren't liable for 
 
 ## Changes and contact
 
-We may update these terms; we'll update the date above. Turkish law applies, without limiting the consumer protection of the country you live in. Contact: [SUPPORT EMAIL].
+We may update these terms; we'll update the date above. Turkish law applies, without limiting the consumer protection of the country you live in. Contact: simplyco.support@gmail.com.

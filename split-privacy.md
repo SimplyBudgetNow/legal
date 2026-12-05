@@ -2,11 +2,9 @@
 title: SimplySplit Privacy Policy
 ---
 
-> DRAFT — fill in the bracketed parts and have it reviewed before publishing.
+**Effective date:** 5 December 2026
 
-**Effective date:** [DATE]
-
-SimplySplit ("the app") is made by [BUSINESS NAME], [ADDRESS], Türkiye ("we", "us"). This policy covers the app on iOS and Android. Contact: [SUPPORT EMAIL].
+SimplySplit ("the app") is made by Bilgehan Altıntaş, Demirkapı Mah., 1708 Sok., No: 1, Şehri Bağcılar Sitesi M Blok, Daire 17, Bağcılar, İstanbul, Türkiye ("we", "us"). This policy covers the app on iOS and Android. Contact: simplyco.support@gmail.com.
 
 ## The short version
 
@@ -43,20 +41,20 @@ The same account works in SimplyBudget. Each app's data stays in that app, excep
 
 ## Who processes your data for us
 
-- **Supabase** (database and sign-in), in [REGION].
+- **Supabase** (database and sign-in), in the European Union (Ireland).
 - **Apple** and **Google Play** (purchases; we never see your card details).
 - **RevenueCat** (records your purchases so Premium follows your account; receives your account id and purchase history).
 - **Sign in with Apple** and **Google Sign-In**, if you choose them.
 
 ## How long we keep it
 
-Until you delete your account or a group. When you delete your account, groups that no one else with an account still uses are deleted with everything in them. In groups you share, the other members keep their balances: your name stays in the group so the numbers still add up, but it is no longer linked to any account, and the expenses you added stay without your account attached. Backups expire within [N] days.
+Until you delete your account or a group. When you delete your account, groups that no one else with an account still uses are deleted with everything in them. In groups you share, the other members keep their balances: your name stays in the group so the numbers still add up, but it is no longer linked to any account, and the expenses you added stay without your account attached. Backups expire within 7 days.
 
 ## Your choices and rights
 
 - **Delete your account** in the app, from the account page ("Delete account"), or by emailing us. More: https://simplybudgetnow.github.io/legal/delete-account
 - **Sign out** at any time; the groups then leave your phone and stay on your account.
-- Depending on where you live (for example under the GDPR or Türkiye's KVKK), you may have the right to access, correct, delete or object to the processing of your data, and to complain to your data protection authority. Write to [SUPPORT EMAIL].
+- Depending on where you live (for example under the GDPR or Türkiye's KVKK), you may have the right to access, correct, delete or object to the processing of your data, and to complain to your data protection authority. Write to simplyco.support@gmail.com.
 
 ## Children
 

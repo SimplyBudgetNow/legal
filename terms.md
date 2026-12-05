@@ -2,11 +2,9 @@
 title: SimplyBudget Terms of Use
 ---
 
-> DRAFT — fill in the bracketed parts and have it reviewed before publishing. On iOS, Apple's standard EULA applies instead.
+**Effective date:** 5 December 2026
 
-**Effective date:** [DATE]
-
-These terms are between you and [BUSINESS NAME], Türkiye ("we"). By using SimplyBudget you accept them.
+These terms are between you and Bilgehan Altıntaş, Türkiye ("we"). By using SimplyBudget you accept them.
 
 ## The app
 
@@ -35,4 +33,4 @@ The app is provided "as is". To the extent the law allows, we aren't liable for 
 
 ## Changes and contact
 
-We may update these terms; we'll update the date above. Turkish law applies, without limiting the consumer protection of the country you live in. Contact: [SUPPORT EMAIL].
+We may update these terms; we'll update the date above. Turkish law applies, without limiting the consumer protection of the country you live in. Contact: simplyco.support@gmail.com.
