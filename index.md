@@ -2,6 +2,8 @@
 title: SimplyBudget & SimplySplit
 ---
 
+Questions or problems? See [Support](support) or email simplyco.support@gmail.com.
+
 **SimplyBudget**
 
 - [Privacy Policy](privacy)
